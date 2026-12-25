@@ -1,0 +1,9 @@
+shots/z*.png
+shots/c[0-9]*.png
+shots/w*.png
+shots/s[AB].png
+shots/sheet.png
+shots/stall.png
+node_modules
+.DS_Store
+__pycache__
